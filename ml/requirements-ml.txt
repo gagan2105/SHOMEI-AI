@@ -1,0 +1,10 @@
+# SHOMEI AI - SLM Fine-Tuning Requirements (separate from API runtime)
+torch>=2.2.0
+transformers>=4.41.0
+datasets>=2.19.0
+peft>=0.11.0
+trl>=0.9.0
+accelerate>=0.30.0
+evaluate>=0.4.2
+# Optional GPU quantization:
+# bitsandbytes>=0.43.0

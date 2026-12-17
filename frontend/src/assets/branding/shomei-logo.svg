@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 164" fill="none">
+  <defs>
+    <linearGradient id="logo-wave-upper" x1="16" y1="126" x2="156" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0E7490" />
+      <stop offset="32%" stop-color="#10BFA9" />
+      <stop offset="76%" stop-color="#1CC8C8" />
+      <stop offset="100%" stop-color="#22D3EE" />
+    </linearGradient>
+    <linearGradient id="logo-wave-lower" x1="42" y1="142" x2="148" y2="124" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D9488" />
+      <stop offset="50%" stop-color="#0891B2" />
+      <stop offset="100%" stop-color="#0EA5E9" />
+    </linearGradient>
+    <linearGradient id="logo-ai" x1="485" y1="42" x2="590" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10BFA9" />
+      <stop offset="100%" stop-color="#22D3EE" />
+    </linearGradient>
+    <linearGradient id="logo-petal" x1="0" y1="-16" x2="0" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F9C0CD" />
+      <stop offset="100%" stop-color="#E589A0" />
+    </linearGradient>
+  </defs>
+
+  <!-- Symbol -->
+  <path
+    d="M110 26 C84 12, 46 21, 31 48 C18 72, 23 102, 45 117 C51 121, 56 123, 61 124 C45 115, 34 97, 36 74 C38 45, 62 24, 92 25 C99 25, 105 26, 110 26 Z"
+    fill="#F1F5F9"
+  />
+  <path
+    d="M107 22 C79 8, 39 19, 25 49 C14 73, 19 101, 38 118"
+    stroke="#F1F5F9"
+    stroke-opacity="0.55"
+    stroke-width="2.1"
+    stroke-linecap="round"
+  />
+  <g transform="translate(123, 41) rotate(-8)">
+    <path d="M0 -18 C-4.8 -17 -6.8 -9 -2.8 -2.8 L0 -5.2 L2.8 -2.8 C6.8 -9 4.8 -17 0 -18 Z" fill="url(#logo-petal)" />
+    <path d="M0 -18 C-4.8 -17 -6.8 -9 -2.8 -2.8 L0 -5.2 L2.8 -2.8 C6.8 -9 4.8 -17 0 -18 Z" fill="url(#logo-petal)" transform="rotate(72)" />
+    <path d="M0 -18 C-4.8 -17 -6.8 -9 -2.8 -2.8 L0 -5.2 L2.8 -2.8 C6.8 -9 4.8 -17 0 -18 Z" fill="url(#logo-petal)" transform="rotate(144)" />
+    <path d="M0 -18 C-4.8 -17 -6.8 -9 -2.8 -2.8 L0 -5.2 L2.8 -2.8 C6.8 -9 4.8 -17 0 -18 Z" fill="url(#logo-petal)" transform="rotate(216)" />
+    <path d="M0 -18 C-4.8 -17 -6.8 -9 -2.8 -2.8 L0 -5.2 L2.8 -2.8 C6.8 -9 4.8 -17 0 -18 Z" fill="url(#logo-petal)" transform="rotate(288)" />
+    <circle r="2.2" fill="#881337" />
+  </g>
+  <text
+    x="78"
+    y="101"
+    text-anchor="middle"
+    fill="#F1F5F9"
+    font-family="'Noto Serif JP', 'Shippori Mincho', 'Yu Mincho', 'Hiragino Mincho ProN', 'MS PMincho', serif"
+    font-size="76"
+    font-weight="600"
+  >証</text>
+  <path
+    d="M16 121 C40 138, 63 125, 88 113 C112 101, 136 101, 158 117 C139 108, 117 109, 95 120 C70 132, 43 145, 16 121 Z"
+    fill="url(#logo-wave-upper)"
+  />
+  <path
+    d="M42 138 C64 148, 86 135, 108 126 C126 119, 141 121, 154 131 C139 125, 124 127, 107 134 C86 144, 62 154, 42 138 Z"
+    fill="url(#logo-wave-lower)"
+  />
+
+  <!-- Hairline divider -->
+  <line x1="184" y1="30" x2="184" y2="132" stroke="#F1F5F9" stroke-opacity="0.28" stroke-width="1.2" />
+
+  <!-- Wordmark (single text element guarantees exact kerning across fonts) -->
+  <text
+    x="212"
+    y="94"
+    fill="#F1F5F9"
+    font-family="'Sora', 'Space Grotesk', 'Inter', system-ui, sans-serif"
+    font-size="56"
+    font-weight="600"
+    letter-spacing="4"
+  >SHOMEI <tspan fill="url(#logo-ai)">AI</tspan></text>
+
+  <!-- Tagline -->
+  <text
+    x="214"
+    y="124"
+    fill="#CBD5E1"
+    font-family="'Inter', system-ui, sans-serif"
+    font-size="14"
+    font-weight="400"
+    letter-spacing="5.5"
+  >TRUTH  <tspan fill="#10BFA9">•</tspan>  TRUST  <tspan fill="#10BFA9">•</tspan>  TRANSPARENCY</text>
+</svg>
