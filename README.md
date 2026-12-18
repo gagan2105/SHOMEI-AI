@@ -1,10 +1,26 @@
-# SHOMEI AI
-
-**Evidence-grounded financial investigation and reconciliation.**
+<div align="center">
+  <h1>SHOMEI AI</h1>
+  <p><strong>Evidence-grounded financial investigation and reconciliation.</strong></p>
+  <p>
+    <a href="https://shomeiai.netlify.app">
+      <img src="https://img.shields.io/badge/Live%20Demo-Open%20SHOMEI%20AI-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" alt="Open the SHOMEI AI live demo">
+    </a>
+  </p>
+  <p>
+    <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
+    <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
+    <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite">
+    <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
+    <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI">
+    <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+    <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
+    <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
+  </p>
+</div>
 
 SHOMEI AI is an in-development platform for organizing financial documents, reconciling transaction records, and supporting investigations with traceable evidence. The repository brings together a React frontend, a FastAPI backend, document-processing and agent modules, and optional blockchain integration.
 
-> **Project status:** This project is under active development. Features, integrations, and deployment configuration may change. The included Docker Compose setup is for local development, not production.
+> **Project status:** This project is under active development. The live demo currently serves the frontend; API-backed features require a deployed and configured backend. The included Docker Compose setup is for local development, not production.
 
 ## What’s in the project
 
@@ -143,6 +159,10 @@ Some backend tests and integrations may require configured services.
 ## Security and deployment
 
 The Compose file contains development defaults and exposes local service ports. The MinIO initialization service also configures anonymous download access for its development bucket. Do not expose this stack to untrusted networks or use these settings for production. Before deploying, review authentication, storage access policies, secrets management, network exposure, and provider configuration for your environment.
+
+### Deploy the frontend to Netlify
+
+The root `netlify.toml` configures Netlify to build the Vite frontend from `frontend/`, publish its `dist/` directory, and serve client-side routes correctly. Set the Netlify production environment variable `VITE_API_URL` to the deployed backend API base URL (for example, `https://api.example.com/api/v1`) before deploying. Without it, API-dependent features report that the API is not configured; local development continues to use `http://localhost:8000/api/v1`.
 
 ## License
 

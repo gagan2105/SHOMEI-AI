@@ -8,7 +8,8 @@ import type {
   UserResponse,
 } from "@/schemas/auth"
 
-const API_BASE = import.meta.env.VITE_API_URL || "http://localhost:8000/api/v1"
+const API_BASE =
+  import.meta.env.VITE_API_URL || (import.meta.env.DEV ? "http://localhost:8000/api/v1" : "")
 
 const STORAGE_KEYS = {
   tokens: "shomei_tokens",
@@ -49,6 +50,10 @@ async function apiRequest<T>(
   options: RequestInit = {},
   includeOrgHeader = false,
 ): Promise<T> {
+  if (!API_BASE) {
+    throw new Error("API is not configured. Set VITE_API_URL to the deployed API base URL.")
+  }
+
   const tokens = getStoredTokens()
   const headers = new Headers(options.headers)
 
